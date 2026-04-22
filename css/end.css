@@ -1,0 +1,297 @@
+.end-end-end{
+    background-color: var(--light-black);
+    position: relative;
+    padding: 40px 2%;
+    display: flex;
+    flex-direction: column;
+}
+.about{
+    display: flex;
+    flex-direction: column;
+}
+.about .logo{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 10px;
+}
+.about .logo img{
+    width: 40px;
+    height: 40px;
+}
+.about .logo h2{
+    font-size: 30px;
+    font-weight: bold;
+    color: inherit;
+    font-family: "Open Sans", sans-serif;
+    color: var(--light-white);
+}
+
+
+.about .logo h2{
+    margin: 0;
+}
+.about .logo h2::after{
+    content: '.';
+    color: var(--light-red-main); 
+}
+.about p{
+    font-family: "Open Sans", sans-serif;
+    color: white;
+}
+.about-social-media{
+    text-align: center;
+    position: relative;
+}
+.about-social-media ul{
+    padding: 0;
+    display: flex;
+    justify-content: space-evenly;
+    list-style: none;
+}
+.about-social-media ul li i{
+    font-weight: 400;
+    font-size: 24px;
+    color: white;
+}
+.about-social-media h3{
+      font-family: "Inter", sans-serif;
+    text-align: center;
+    font-size: 18.27px;
+    font-weight: bold;
+    color: white;
+    padding: 10px;
+    margin-bottom: 10px;
+    position: relative;
+}
+.about-social-media h3::after{
+      content: '';
+      position: absolute;
+      top: 100%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      width: 100%;
+      height: 1px;
+      background-color: #585858;
+}
+.subscription{
+    text-align: start;
+    height: auto;
+}
+.subscription h3{
+    font-family: "Inter", sans-serif;
+    font-size: 18.27px;
+    font-weight: bold;
+    color: #fff;
+
+}
+.subscription p{
+    font-family: "Open Sans", sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    color: #fff;
+    margin: 10px 0;
+
+}
+.subscription-input {
+    margin: 10px 0;
+    width: 100%;
+}
+.subscription-input input{
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+}
+.subscription-input button{
+        background-color: var(--light-red-main) ;
+    width: 100%;
+    padding: 10px;
+    text-align: center;
+}
+.subscription-input button i {
+    font-weight: 900;
+}
+.subscription-input button p{
+    margin: 0;
+}
+.subscription-input button{
+    background-color: var(--light-red-hover);
+}
+.end-end-end .quick-links h3{
+    font-family: "Inter", sans-serif;
+    font-size: 18.27px;
+    font-weight: bold;
+    color: #fff;
+}
+.end-end-end .quick-links ul{
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    column-gap: 20px;
+    padding: 0;
+}
+.end-end-end .quick-links li{
+    width: calc(50% - 10px);
+    color: #fff;
+    transition: 0.3s all ease-in;
+}
+.end-end-end .quick-links li i{
+    display: inline-block;
+    transition: 0.3s all ease-in;
+    
+    color: #fff;
+}
+.end-end-end .quick-links li p{
+    margin-left: 3px;
+    display: inline-block;
+    transition: 0.3s all ease-in;
+    font-family: "Open Sans", sans-serif;
+    color: #fff;
+}
+.end-end-end .quick-links li:hover i {
+    transform: translateX(10px);
+    background-color: #222222;
+}
+.end-end-end .quick-links li:hover  p{
+    transform: translateX(10px);
+    background-color: #222222;
+}
+.end-end-end .quick-links li:hover  {
+    transform: translateX(10px);
+    background-color: #222222;
+}
+.get-in-touch {
+    text-align: start;
+}
+.get-in-touch h3{
+    font-family: "Inter", sans-serif;
+    font-size: 18.27px;
+    font-weight: bold;
+    color: #fff;
+}
+.get-in-touch ul{
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    column-gap: 20px;
+    padding: 0;
+}
+.get-in-touch li{
+    width: 100%;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 8px;
+}
+.get-in-touch li i {
+    font-size: 22px;
+    font-weight: 900;
+    color: var(--light-red-main);
+}
+.get-in-touch li p {
+    font-size: 16px;
+    font-weight: 400;
+    color: #fff;
+    font-family: "Open Sans", sans-serif;
+
+}
+@media screen and (min-width: 575px) {
+    .end-end-end{
+        padding: 40px 7%;
+    }
+    .subscription-input{
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        align-items: center;
+    }
+    .subscription-input button{
+        display: flex;
+        width: 30%;
+    justify-content: center;
+    align-items: center;
+    height: 40px;
+    padding: 0;
+    border: none;
+    background-color: var(--light-red-hover);
+    }
+    .subscription-input input{
+        width: calc(70% - 10px);
+        margin: 10px;
+        display: inline-block;
+    }
+    
+}
+
+
+@media screen and (min-width: 768px){
+    .end-end-end {
+        display: flex;
+        flex-direction: row;    
+        flex-wrap: wrap;     
+        align-items: start;  
+}
+
+.about {
+    order: 1;
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    
+}
+
+.get-in-touch {
+    order: 2;
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+}
+
+  .subscription {
+    order: 3;
+    width: 100%;
+  }
+  .subscription button {
+    margin: 0;
+  }
+  .subscription input {
+    margin: 0;
+    margin-right: 7px;
+  }
+
+  .quick-links {
+    order: 4;
+    width: 100%;
+  }
+}
+@media screen and (min-width: 992px){
+    .end-end-end {
+            padding: 40px 5%;
+        display: flex;
+        flex-direction: row;    
+        flex-wrap: wrap;         
+        justify-content: center;
+  }
+.about {
+    order: 1;
+    width: 25%;
+    margin: 0;
+}
+.get-in-touch {
+    order: 3;
+    width: 25%;
+    margin: 0;
+}
+.subscription {
+    order: 2;
+    width: 50%;
+    margin: 0;
+    }
+    .quick-links {
+        margin-left:20px ;
+    order: 4;
+    width: 25%;
+    }
+}

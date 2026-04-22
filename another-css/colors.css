@@ -1,0 +1,20 @@
+:root{
+    --light-red-main:#ce1212;
+    --light-red-hover:#e61415;
+    --light-black:#000;
+    --light-gray:#37373F;
+    --light-chef-head:#212529;
+    --light-white:#fff;
+    --light-bg:#eeeeee;
+    --light-selection-bg:#d85454;
+}
+:root{
+    --dark-black:#000;
+    --dark-black2:#171717;
+    --dark-white:#fff;
+    --dark-bg:#252525;
+    --dark-bg2:#202020;
+    --dark-brown-main:#c17e1f;
+    --dark-selection-bg:#d58c1e;
+
+}

@@ -1,0 +1,142 @@
+    body:has(.chefs.entery:target .dark-light-mode input:checked) li a[href="#chefs"]::before{
+        background-color: var(--dark-brown-main);
+    }
+    body:has(.dark-light-mode input:checked):has(.chefs:target) li a[href="#chefs"] {
+      color: var(--dark-white) !important;
+    }
+    body:has(.entery:target .dark-light-mode input:checked) li a[href="#entery"]::before{
+        background-color: var(--dark-brown-main);
+    }
+    body:has(.dark-light-mode input:checked):has(.entery:target) li a[href="#entery"] {
+      color: var(--dark-white) !important;
+    }
+    body:has(.gallery:target .dark-light-mode input:checked) li a[href="#gallery"]::before{
+        background-color: var(--dark-brown-main);
+    }
+    body:has(.dark-light-mode input:checked):has(.gallery:target) li a[href="#gallery"] {
+      color: var(--dark-white) !important;
+    }
+    body:has(.contact:target .dark-light-mode input:checked) li a[href="#contact"]::before{
+        background-color: var(--dark-brown-main);
+    }
+    body:has(.dark-light-mode input:checked):has(.contact:target) li a[href="#contact"] {
+      color: var(--dark-white) !important;
+    }
+    body:has(.dark-light-mode input:checked) .nav{
+        background-color: var(--dark-black);
+    }
+
+body:has(.dark-light-mode input:checked) .nav .logo a {
+  color: var(--dark-white);
+}
+body:has(.dark-light-mode input:checked) .nav .logo p::after{
+  color: var(--dark-brown-main);
+}
+body:has(.dark-light-mode input:checked) *::selection{
+  background-color:var(--dark-selection-bg) ;
+  color: var(--dark-black);
+}
+body:has(.dark-light-mode input:checked) .home-text-1stlogo a{
+  color: var(--dark-black);
+}
+body:has(.dark-light-mode input:checked) .home-text-1stlogo {
+  background-color: var(--dark-brown-main);
+}
+body:has(.dark-light-mode input:checked) .home-text-1stlogo:hover {
+  background-color: var(--dark-selection-bg);
+}
+body:has(.dark-light-mode input:checked) .circle i {
+  color: var(--dark-white); 
+}
+body:has(.dark-light-mode input:checked) .circle {
+  background-color: var(--dark-black); 
+}
+body:has(.dark-light-mode input:checked) .circle::before {
+  border-color: var(--dark-brown-main); 
+  border-right-color: transparent;
+  border-bottom-color: transparent;
+}
+body:has(.dark-light-mode input:checked) .home-text a .watch-video p {
+  color: var(--dark-white);
+}
+body:has(.dark-light-mode input:checked) .home .home-text h2 {
+  color: var(--dark-white);
+}
+body:has(.dark-light-mode input:checked) .entery {
+  background-color: var(--dark-bg);
+}
+body:has(.dark-light-mode input:checked) .nav .links ul a:hover {
+  color: var(--dark-white);
+}
+body:has(.dark-light-mode input:checked) .nav .links ul a::before {
+  background-color: var(--dark-brown-main);
+}
+body:has(.dark-light-mode input:checked) .video-btn:hover .watch-video .logo i {
+  color: var(--dark-brown-main);
+}
+body:has(.dark-light-mode input:checked) .video-btn:hover p {
+  color: var(--dark-brown-main) !important;
+}
+body:has(.dark-light-mode input:checked) .chefs .content{
+  background-color: var(--dark-black2);
+}
+body:has(.dark-light-mode input:checked) .content::before{
+  background-image: url(../images/team-shape-dark.svg);
+}
+body:has(.dark-light-mode input:checked) .chef-card  h3{
+  color: var(--dark-white);
+}
+body:has(.dark-light-mode input:checked) .chefs .heading p{
+  color: var(--dark-white);
+}
+body:has(.dark-light-mode input:checked) .chefs .heading p span{
+  color: var(--dark-brown-main);
+}
+body:has(.dark-light-mode input:checked) .chefs{
+  background-color: var(--dark-bg2);
+}
+body:has(.dark-light-mode input:checked) .gallery{
+  background-color: var(--dark-bg);
+}
+body:has(.dark-light-mode input:checked) .gallery-intery p{
+  color: var(--dark-white);
+}
+body:has(.dark-light-mode input:checked) .gallery-intery p span{
+  color: var(--dark-brown-main);
+}
+body:has(.dark-light-mode input:checked) .contact-form form  input:focus{
+  outline-color: var(--dark-brown-main);
+}
+body:has(.dark-light-mode input:checked) .contact-form textarea:focus{
+  outline-color: var(--dark-brown-main);
+}
+body:has(.dark-light-mode input:checked) .contact{
+  background-color: var(--dark-bg2);
+}
+body:has(.dark-light-mode input:checked) .contact-form form {
+  background-color: var(--dark-black2);
+}
+body:has(.dark-light-mode input:checked) .contact-details .contant-details-item {
+  background-color: #0d0d0d;
+}
+body:has(.dark-light-mode input:checked) .contact-details .contant-details-item p{
+  color: var(--dark-white);
+}
+body:has(.dark-light-mode input:checked) .contact-logo{
+  background: var(--dark-brown-main);
+}
+body:has(.dark-light-mode input:checked) .contact-logo i{
+ color: var(--dark-black);
+}
+body:has(.dark-light-mode input:checked) .about .logo h2::after{
+ color: var(--dark-brown-main);
+}
+body:has(.dark-light-mode input:checked) .get-in-touch li i{
+ color: var(--dark-brown-main);
+}
+body:has(.dark-light-mode input:checked) .contact-form button {
+  background-color: var(--dark-brown-main);
+}
+body:has(.dark-light-mode input:checked) .contact-form button:hover {
+  background-color: var(--dark-selection-bg);
+}

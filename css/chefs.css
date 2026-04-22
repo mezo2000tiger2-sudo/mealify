@@ -1,0 +1,159 @@
+.chefs{
+    position: relative;
+    padding: 90px 10%;
+     background-color: var(--light-white); 
+}
+.chefs .heading{
+    text-align: center;
+}
+.chefs .heading{
+    text-align: center;
+}
+.cards {
+    display: flex;
+    gap: 30px;
+    flex-direction: column;
+}
+.chefs .heading h2{
+    color: #7F7F90;
+     font-family: "Inter", sans-serif;
+     font-size: 14px;
+     font-weight: 400;
+     margin: 0;
+    }
+    .chefs .heading p{
+        font-family: "Amatic SC", sans-serif;
+        font-size: 50px;
+        font-weight: 400;
+        color: var(--light-chef-head);
+        margin: 0;
+        margin-bottom: 55px;
+}
+.chefs .heading p span{
+    color: var(--light-red-main);
+}
+.chefs .chef-card{
+    overflow: hidden;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    border-radius: 7px;
+    text-align: center;
+    overflow: hidden;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.7);
+    transition: 0.35s all ease-in-out;
+}
+.chef-card:hover{
+    transform: scale(1.07);
+}
+
+.chefs .content{
+    background-color: white;
+    position: relative;
+    padding: 10px 25px 25px;
+}
+.chef-card .image img{
+    width: 100%;
+    display: block;
+}
+.chef-card  p{
+    margin: 0;
+    color: #7F7F90;
+    font-size: 15px;
+    font-family: "Open Sans", sans-serif;
+    font-style: italic;
+}
+.chef-card  h4{
+    color: #7F7F90;
+    font-size: 14px;
+    font-weight: 300;
+    margin: 5px 0 10px;
+    font-family: "Open Sans", sans-serif;
+    font-style: normal;
+}
+.chef-card  h3{
+    position: relative;
+    margin-top: 0;
+    color: #212529;
+    font-size: 18.72px;
+    font-weight: 700;
+    font-family: "Inter", sans-serif;
+    font-style: normal;
+}
+.cards{
+    display: flex;
+    gap: 30px;
+    flex-direction: column;
+}
+.content::before{
+
+    content: "";
+    background-image: url(../images/team-shape.svg);
+    position: absolute;
+    left: 0;
+    top: -59px;
+    width: 100%;
+    height: 60px;
+}
+.chef-card ul {
+    background-color: #ffffff4d;
+    padding: 10px;
+    border-radius: 5px;
+    position: absolute; 
+    top: 30px;
+    right: 25px;
+    transform: translateX(200%);
+    transition: transform 0.3s ease-in-out;
+}
+.chefs :has(.chef-card:hover) ul {
+    transition-delay: 0.35s;
+}
+
+
+.chef-card ul li {
+    list-style: none;
+    padding: 10px 5px;
+}
+
+.chef-card ul li i {
+    font-size: 18px;
+    color: #37373f66;
+    transition: color 0.15s ease-in-out;
+}
+
+.chef-card:hover ul {
+    transform: translateX(0);
+}
+.chef-card ul i:hover{
+    color: #494750;
+}
+
+@media screen and (min-width: 768px) {
+  .cards {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;   
+    gap: 30px;
+  }
+  .chefs .chef-card {
+    width: calc(50% - 30px); 
+  }
+}
+
+@media  screen and (min-width: 992px){
+    .chefs{
+        padding: 90px 5%;
+    }
+    .cards {
+    display: flex;
+    justify-content: center;
+    flex-direction: row;
+    flex-wrap: wrap;   
+    gap: 30px;
+  }
+  .chefs .chef-card {
+    width: calc(33.333% - 30px); 
+  }
+    
+}
